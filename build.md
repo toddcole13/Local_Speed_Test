@@ -26,6 +26,7 @@ Project log. Every change is recorded here before or with the commit (Project ru
 ### 2026-12-06 — GitHub remote live
 - Remote: https://github.com/toddcole13/Local_Speed_Test (branch `main`), pushed by Todd from his Mac.
 - Workflow (Project rule 2): Claude commits to the local clone; Todd pushes from Terminal or Xcode (Source Control → Push). Claude can't push: the org's GitHub connector is off, and Claude's shell on the Mac can only clone or fetch from GitHub, not push.
+- Update (same day): Claude GitHub MCP Connector app installed on `toddcole13` with access to `Local_Speed_Test`. New workflow: Claude pushes changes to GitHub through the GitHub connector, then syncs the local clone to `origin/main`, so GitHub and the local clone always match. Todd can still push by hand.
 
 ## Decisions
 | ID | Decision | Status | Verified on | Evidence |
