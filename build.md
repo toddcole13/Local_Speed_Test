@@ -23,6 +23,10 @@ Project log. Every change is recorded here before or with the commit (Project ru
 - Local git repo initialized (branch `main`), with `.gitignore` and `README.md`.
 - GitHub remote: **pending** — repo `Local_Speed_Test` must be created on GitHub, then `git remote add origin` + `git push -u origin main`.
 
+### 2026-12-06 — GitHub remote live
+- Remote: https://github.com/toddcole13/Local_Speed_Test (branch `main`), pushed by Todd from his Mac.
+- Workflow (Project rule 2): Claude commits to the local clone; Todd pushes from Terminal or Xcode (Source Control → Push). Claude can't push: the org's GitHub connector is off, and Claude's shell on the Mac can only clone or fetch from GitHub, not push.
+
 ## Decisions
 | ID | Decision | Status | Verified on | Evidence |
 |---|---|---|---|---|
